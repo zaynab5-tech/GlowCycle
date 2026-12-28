@@ -1,0 +1,97 @@
+.gc-pub-header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background-color: rgba(252, 248, 249, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--gc-outline-variant);
+}
+
+.gc-pub-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 72px;
+  gap: var(--gc-space-4);
+}
+
+.gc-pub-nav {
+  display: flex;
+  align-items: center;
+  gap: var(--gc-space-3);
+}
+
+.gc-pub-nav__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--gc-space-3);
+  border-radius: var(--gc-radius-full);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--gc-on-surface-variant);
+  text-decoration: none;
+  transition: background-color var(--gc-dur-fast) var(--gc-ease), color var(--gc-dur-fast) var(--gc-ease);
+}
+
+.gc-pub-nav__link:hover {
+  background-color: var(--gc-surface-container);
+  color: var(--gc-on-surface);
+}
+
+.gc-pub-menu-btn {
+  display: none;
+  width: 48px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--gc-outline-variant);
+  border-radius: var(--gc-radius-full);
+  background-color: var(--gc-surface-lowest);
+  color: var(--gc-on-surface);
+}
+
+.gc-pub-mobile-nav {
+  display: none;
+  flex-direction: column;
+  gap: var(--gc-space-2);
+  padding: var(--gc-space-3) var(--gc-space-4) var(--gc-space-5);
+  background-color: var(--gc-surface-lowest);
+  border-bottom: 1px solid var(--gc-outline-variant);
+}
+
+.gc-pub-mobile-nav__link {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 var(--gc-space-3);
+  border-radius: var(--gc-radius-sm);
+  color: var(--gc-on-surface);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.gc-pub-mobile-nav__link:hover {
+  background-color: var(--gc-surface-low);
+}
+
+.gc-pub-mobile-nav__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gc-space-2);
+  margin-top: var(--gc-space-2);
+}
+
+@media (max-width: 720px) {
+  .gc-pub-nav {
+    display: none;
+  }
+
+  .gc-pub-menu-btn {
+    display: inline-flex;
+  }
+
+  .gc-pub-mobile-nav {
+    display: flex;
+  }
+}

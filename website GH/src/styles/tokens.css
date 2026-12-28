@@ -1,0 +1,105 @@
+/* ==========================================================================
+   GlowCycle Design Tokens — Morning Botanical Notebook (Light Theme Only)
+   Aligned with DESIGN.md v1 (WCAG 2.1 Level AA verified).
+   Primary blush updated from #A84866 → #9C3F5C (5.04:1 on #FADDE5).
+   ========================================================================== */
+
+:root {
+  /* Surface Hierarchy (M3 Light) */
+  --gc-bg: #fcf8f9;
+  --gc-surface-lowest: #ffffff;
+  --gc-surface-low: #f7f0f3;
+  --gc-surface-container: #f1e8ec;
+  --gc-surface-high: #eadee4;
+
+  /* Ink & Neutrals */
+  --gc-on-surface: #2d2229;           /* 14.52:1 on bg, 15.30:1 on white */
+  --gc-on-surface-variant: #594a54;   /*  7.87:1 on bg,  8.29:1 on white */
+  --gc-on-surface-muted: #6b5b66;     /*  6.02:1 on bg,  6.34:1 on white */
+  --gc-outline: #82717c;              /*  4.33:1 on bg (AA UI), 4.56:1 on white */
+  --gc-outline-variant: #ddd0d6;      /* Decorative hairline only */
+
+  /* Primary — Blush (Skincare / Brand CTA) */
+  --gc-primary: #9c3f5c;              /* 6.40:1 on white, 6.08:1 on bg, 5.04:1 on #FADDE5 */
+  --gc-primary-hover: #8f3954;        /* 7.29:1 on white, 5.74:1 on #FADDE5 */
+  --gc-primary-container: #fadde5;
+  --gc-on-primary-container: #4a1829; /* 11.38:1 on #FADDE5 */
+  --gc-on-primary: #ffffff;
+
+  /* Secondary — Lavender (Sleep / Resting State) */
+  --gc-secondary: #63518e;            /* 6.78:1 on white, 5.44:1 on #EAE3F8 */
+  --gc-secondary-hover: #53427a;
+  --gc-secondary-container: #eae3f8;
+  --gc-on-secondary-container: #281b4a; /* 12.51:1 on #EAE3F8 */
+
+  /* Tertiary — Sage (Mood / Garden Growth) */
+  --gc-tertiary: #3f6b50;             /* 6.12:1 on white, 4.96:1 on #DCEBE1 */
+  --gc-tertiary-hover: #335842;
+  --gc-tertiary-container: #dcebe1;
+  --gc-on-tertiary-container: #163522; /* 10.86:1 on #DCEBE1 */
+
+  /* Semantic Pillar & Feedback Accents */
+  --gc-water: #2f657e;                /* 6.40:1 on white, 5.26:1 on #D9ECF5 */
+  --gc-water-hover: #255267;
+  --gc-water-container: #d9ecf5;
+  --gc-on-water-container: #123a4c;   /* 9.95:1 on #D9ECF5 */
+
+  --gc-reminder: #8a5a1a;             /* 5.90:1 on white, 5.06:1 on #FAECD4 */
+  --gc-reminder-container: #faecd4;
+  --gc-on-reminder-container: #4a2e07; /* 10.69:1 on #FAECD4 */
+
+  --gc-error: #a43743;                /* 6.55:1 on white, 5.11:1 on #FADCE0 */
+  --gc-error-container: #fadce0;
+  --gc-on-error-container: #54151d;   /* 10.90:1 on #FADCE0 */
+
+  /* Decorative Pastels (Never pair with white text; use --gc-on-surface) */
+  --gc-pastel-blush: #f2b8c6;
+  --gc-pastel-lavender: #c8b8ea;
+  --gc-pastel-sage: #a8cfb6;
+  --gc-pastel-cream: #fbf1dc;
+  --gc-pastel-sky: #b8dceb;
+  --gc-soil-warm: #c9b5a8;
+  --gc-pot-terracotta: #d59a86;
+  --gc-pot-rim: #c4846f;
+
+  /* Typography */
+  --gc-font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --gc-font-body: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Spacing Scale (4px base unit) */
+  --gc-space-1: 4px;
+  --gc-space-2: 8px;
+  --gc-space-3: 12px;
+  --gc-space-4: 16px;
+  --gc-space-5: 20px;
+  --gc-space-6: 24px;
+  --gc-space-8: 32px;
+  --gc-space-10: 40px;
+  --gc-space-12: 48px;
+  --gc-space-16: 64px;
+
+  /* Corner Radius */
+  --gc-radius-xs: 8px;
+  --gc-radius-sm: 12px;
+  --gc-radius-md: 16px;
+  --gc-radius-lg: 20px;
+  --gc-radius-xl: 28px;
+  --gc-radius-full: 9999px;
+
+  /* Plum-tinted Soft Elevation */
+  --gc-shadow-1: 0 1px 2px rgba(45, 34, 41, 0.05), 0 1px 3px rgba(45, 34, 41, 0.04);
+  --gc-shadow-2: 0 4px 14px rgba(45, 34, 41, 0.07);
+  --gc-shadow-3: 0 8px 24px rgba(45, 34, 41, 0.10);
+  --gc-shadow-4: 0 16px 40px rgba(45, 34, 41, 0.14);
+
+  /* Motion */
+  --gc-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --gc-dur-fast: 150ms;
+  --gc-dur-med: 280ms;
+  --gc-dur-bloom: 550ms;
+
+  /* Layout */
+  --gc-max-width: 1200px;
+  --gc-sidebar-width: 248px;
+  --gc-rail-width: 80px;
+}

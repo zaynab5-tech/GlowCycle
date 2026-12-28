@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&display=swap');
+/* Bright colours */
+:root{--gc-bg:#fff9ec;--gc-primary:#c2185b;--gc-primary-hover:#a3124b;--gc-primary-container:#ffd6e7;
+--gc-secondary:#6a3fd0;--gc-secondary-container:#e6dcff;--gc-tertiary:#1b7a43;--gc-tertiary-container:#d3f7df;
+--gc-water:#0a6c91;--gc-water-container:#cdefff;--gc-pastel-blush:#ff8fbc;--gc-pastel-lavender:#b99cff;
+--gc-pastel-sage:#7fe0a4;--gc-pastel-sky:#7fd6ff;--gc-pot-terracotta:#ff9f68;--gc-pot-rim:#f57c45;
+--gc-outline-variant:#ffc2dc;--gc-font-display:"Fredoka",system-ui,sans-serif;--ease-out:cubic-bezier(.23,1,.32,1)}
+/* Buttons shrink a little when pressed */
+.gc-btn{transition:transform 140ms var(--ease-out),background-color 200ms ease}
+.gc-btn:active:not(:disabled){transform:scale(.96)}
+.gc-card{border:2px solid var(--gc-outline-variant)}
+/* Flowers grow, then sway */
+.gc-flower{transform-origin:bottom center;animation:grow 550ms var(--ease-out),sway 4s ease-in-out 550ms infinite alternate}
+@keyframes grow{from{transform:scale(.9);opacity:0}}
+@keyframes sway{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
+/* Celebration */
+.party{position:fixed;left:50%;top:55%;pointer-events:none;z-index:99}
+.party span{position:absolute;font-size:34px;animation:fly 1400ms var(--ease-out) forwards}
+@keyframes fly{to{transform:translate(var(--x),var(--y));opacity:0}}
+@media (prefers-reduced-motion:reduce){.gc-flower{animation:none}.party{display:none}}

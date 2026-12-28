@@ -1,0 +1,205 @@
+.gc-auth {
+  min-height: 100vh;
+  background-color: var(--gc-bg);
+  padding-bottom: var(--gc-space-12);
+}
+
+.gc-auth__topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 76px;
+}
+
+.gc-auth__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: var(--gc-space-8);
+  align-items: start;
+  padding-top: var(--gc-space-4);
+}
+
+.gc-auth__aside {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--gc-space-4);
+}
+
+.gc-auth__flowers {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--gc-space-2);
+  padding: var(--gc-space-3);
+  border-radius: var(--gc-radius-lg);
+  background-color: var(--gc-surface-lowest);
+  border: 1px solid var(--gc-outline-variant);
+  justify-items: center;
+}
+
+.gc-auth__demo-hint {
+  width: 100%;
+  padding: var(--gc-space-4);
+  border-radius: var(--gc-radius-md);
+  background-color: var(--gc-surface-low);
+  border: 1px solid var(--gc-outline-variant);
+}
+
+.gc-auth__demo-hint-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--gc-on-surface);
+}
+
+.gc-auth__demo-hint-title svg {
+  color: var(--gc-secondary);
+}
+
+/* Auth Card */
+.gc-auth__card {
+  padding: var(--gc-space-6);
+  border-radius: var(--gc-radius-xl);
+  box-shadow: var(--gc-shadow-2);
+}
+
+.gc-auth__tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  padding: 4px;
+  border-radius: var(--gc-radius-full);
+  background-color: var(--gc-surface-container);
+  margin-bottom: var(--gc-space-6);
+}
+
+.gc-auth__tab {
+  min-height: 44px;
+  border: none;
+  border-radius: var(--gc-radius-full);
+  background: transparent;
+  color: var(--gc-on-surface-variant);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  transition: background-color var(--gc-dur-fast) var(--gc-ease), color var(--gc-dur-fast) var(--gc-ease);
+}
+
+.gc-auth__tab--active {
+  background-color: var(--gc-surface-lowest);
+  color: var(--gc-primary);
+  box-shadow: var(--gc-shadow-1);
+}
+
+.gc-auth__header {
+  margin-bottom: var(--gc-space-5);
+}
+
+.gc-auth__form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gc-space-4);
+}
+
+.gc-password-wrap {
+  position: relative;
+}
+
+.gc-password-input {
+  padding-right: 52px;
+}
+
+.gc-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 4px;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: var(--gc-radius-full);
+  background: transparent;
+  color: var(--gc-on-surface-variant);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gc-password-toggle:hover {
+  background-color: var(--gc-surface-container);
+  color: var(--gc-on-surface);
+}
+
+.gc-pw-rules {
+  list-style: none;
+  padding: 0;
+  margin: 2px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.gc-pw-rules li {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: var(--gc-radius-full);
+  background-color: var(--gc-surface-container);
+  color: var(--gc-on-surface-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.gc-pw-rules li.gc-pw-rule--ok {
+  background-color: var(--gc-tertiary-container);
+  color: var(--gc-on-tertiary-container);
+}
+
+.gc-auth__switch {
+  margin: var(--gc-space-5) 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--gc-on-surface-variant);
+}
+
+.gc-inline-link {
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: var(--gc-primary);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.gc-inline-link:hover {
+  color: var(--gc-primary-hover);
+}
+
+@media (max-width: 900px) {
+  .gc-auth__grid {
+    grid-template-columns: 1fr;
+    gap: var(--gc-space-6);
+  }
+
+  .gc-auth__aside {
+    order: 2;
+  }
+
+  .gc-auth__card {
+    order: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .gc-auth__card {
+    padding: var(--gc-space-5);
+  }
+
+  .gc-auth__flowers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
